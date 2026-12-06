@@ -1,5 +1,7 @@
 <!doctype html>
 <html lang="ar"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#c49a82"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="دليل الأسنان">
 <style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>دليل عيادة الأسنان</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -451,4 +453,5 @@ o.innerHTML=`<div class="ok"><b>Paracetamol</b>: <bdi>${r(10*w)}–${r(15*w)} mg
 ['#w','#la','#heart'].forEach(s=>$(s).addEventListener('input',la));$('#cw').oninput=ch;la();ch();
 </script>
 
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </html>
