@@ -1,13 +1,13 @@
 {
- "name": "دليل عيادة الأسنان",
- "short_name": "دليل الأسنان",
+ "name": "Dental Assistant",
+ "short_name": "Dental Assistant",
  "lang": "ar",
  "dir": "rtl",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#f8f3ee",
- "theme_color": "#c49a82",
+ "background_color": "#f4f8fa",
+ "theme_color": "#176b91",
  "icons": [
   {
    "src": "icon-192.png",
