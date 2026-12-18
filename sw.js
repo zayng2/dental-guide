@@ -1,5 +1,6 @@
-const C='dental-v1';
-const FILES=['./','manifest.json','icon-180.png','icon-192.png','icon-512.png'];
+const IMGS=[];
+const C='dental-v2';
+const FILES=['./','manifest.json','icon-180.png','icon-192.png','icon-512.png'].concat(IMGS.map(n=>'img/'+n));
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(self.clients.claim())});
 // network first, so updates arrive when online; saved copy when offline
